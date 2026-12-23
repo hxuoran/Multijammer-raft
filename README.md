@@ -1,6 +1,6 @@
 # Multijammer-raft
 
-[![Lean CI](https://github.com/ab8266339/Multijammer-raft/actions/workflows/lean_action_ci.yml/badge.svg?branch=main)](https://github.com/ab8266339/Multijammer-raft/actions/workflows/lean_action_ci.yml)
+[![Lean CI](https://github.com/hxuoran/Multijammer-raft/actions/workflows/lean_action_ci.yml/badge.svg?branch=main)](https://github.com/hxuoran/Multijammer-raft/actions/workflows/lean_action_ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Lean and other proofs for **Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers**, by Hao Xu, Yinuo Liu, and Yan Liu, accepted in **IEEE Wireless Communications Letters (IEEE WCL)** (manuscript ID **WCL2026-2945**).

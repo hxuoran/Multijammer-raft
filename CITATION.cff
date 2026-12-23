@@ -12,7 +12,7 @@ authors:
   - family-names: Liu
     given-names: Yan
 license: MIT
-repository-code: "https://github.com/ab8266339/Multijammer-raft"
+repository-code: "https://github.com/hxuoran/Multijammer-raft"
 preferred-citation:
   type: article
   title: "Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers"
