@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these proofs or the accompanying paper, please cite as below."
+title: "Lean 4 Proof Supplement for Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Hao
+    orcid: "https://orcid.org/0000-0001-7237-7905"
+    affiliation: "Tongji University"
+  - family-names: Liu
+    given-names: Yinuo
+  - family-names: Liu
+    given-names: Yan
+license: MIT
+repository-code: "https://github.com/ab8266339/Multijammer-raft"
+preferred-citation:
+  type: article
+  title: "Raft-Based Wireless Blockchain Networks in the Presence of Multiple Malicious Jammers"
+  authors:
+    - family-names: Xu
+      given-names: Hao
+    - family-names: Liu
+      given-names: Yinuo
+    - family-names: Liu
+      given-names: Yan
+  journal: "IEEE Wireless Communications Letters"
+  year: 2026
