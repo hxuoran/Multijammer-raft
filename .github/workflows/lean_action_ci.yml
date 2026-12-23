@@ -14,10 +14,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
         with:
-          project-dir: proofs/lean
+          axiom-audit-root: proofs/lean
       - name: Axiom audit
+        working-directory: proofs/lean
         run: |
-          cd proofs/lean && ~/.elan/bin/lake env lean AxiomAudit.lean > /tmp/audit_output.txt
+          ~/.elan/bin/lake env lean AxiomAudit.lean > /tmp/audit_output.txt
           cat /tmp/audit_output.txt
           python3 - <<'PY'
           import re, sys
